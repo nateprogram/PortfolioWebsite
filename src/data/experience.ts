@@ -44,9 +44,15 @@ export const EXPERIENCE: ReadonlyArray<ExperienceEntry> = [
     start: "Jul 2026",
     end: null,
     blurb: "Microsoft Solutions Partner.",
-    // Add 2-3 bullets here as the role takes shape; they flow to the
-    // homepage, /resume, and the PDF automatically.
-    bullets: [],
+    bullets: [
+      "Build a custom ticketing system with AI auto-routing that gets every ticket to the right team without manual triage.",
+      "Write TypeScript in a full Azure DevOps dev pipeline (repos, pull requests, CI/CD) integrated with Power Apps.",
+      "Design and deliver Copilot Studio training that has helped makers build their own AI agents.",
+      "Provide hands-on enablement that takes teams from idea to working agent, with best practices built in.",
+      "Help organizations control AI spend by governing where Copilot Studio agents run and which AI features and connectors they can use.",
+      "Design custom DLP policies that protect sensitive data without slowing makers down.",
+      "Set up ALM pipelines and a clean Dev/Test/Prod environment strategy for safe, repeatable deployments.",
+    ],
     tags: ["Azure DevOps", "Anthropic Associate Certified"],
   },
   {

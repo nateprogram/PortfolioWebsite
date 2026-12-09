@@ -45,13 +45,7 @@ export const EXPERIENCE: ReadonlyArray<ExperienceEntry> = [
     end: null,
     blurb: "Microsoft Solutions Partner.",
     bullets: [
-      "Build a custom ticketing system with AI auto-routing that gets every ticket to the right team without manual triage.",
-      "Write TypeScript in a full Azure DevOps dev pipeline (repos, pull requests, CI/CD) integrated with Power Apps.",
-      "Design and deliver Copilot Studio training that has helped makers build their own AI agents.",
-      "Provide hands-on enablement that takes teams from idea to working agent, with best practices built in.",
-      "Help organizations control AI spend by governing where Copilot Studio agents run and which AI features and connectors they can use.",
-      "Design custom DLP policies that protect sensitive data without slowing makers down.",
-      "Set up ALM pipelines and a clean Dev/Test/Prod environment strategy for safe, repeatable deployments.",
+      "Working across the full Microsoft Power Platform lifecycle: building pro-code solutions, enabling teams on Copilot Studio, and governing the platform so it scales safely and cost-effectively.",
     ],
     tags: ["Azure DevOps", "Anthropic Associate Certified"],
   },
@@ -66,7 +60,6 @@ export const EXPERIENCE: ReadonlyArray<ExperienceEntry> = [
     bullets: [
       "Built SquadPact, a scheduling, RSVP, chat, and payments app for adult soccer leagues, shipped to web, iOS, and Android from one TypeScript codebase (Next.js + Capacitor).",
       "Designed a 30-model Prisma schema and 114 API route handlers covering leagues, seasons, rosters, events, RSVPs, team and direct chat, payments, and a player marketplace.",
-      "Per-league scrapers (GSSL, Rats) fill in schedules, teams, and results. A scheduled job moves each team through commitment, recruiting, payment, and active phases.",
       "Integrates Neon Postgres, Clerk auth, Stripe (platform fee), Firebase push, Resend email, and Vercel Blob.",
       "Also shipped Budget Buddy (web paycheck planner) and Adaptive Strength Trainer (Android AI training app).",
     ],

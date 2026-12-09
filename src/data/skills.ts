@@ -41,7 +41,8 @@ import { PROJECTS, type Project } from "./projects-list";
 export type SkillGroupLabel =
   | "Languages"
   | "Frameworks & Engines"
-  | "Tools, Infrastructure & Databases";
+  | "Tools, Infrastructure & Databases"
+  | "Microsoft Platform & AI";
 
 type SkillEntry = {
   /** URL-safe id, used in `?skill=`. */
@@ -82,12 +83,21 @@ const ENTRIES: ReadonlyArray<SkillEntry> = [
   { id: "postgresql", name: "PostgreSQL", group: "Tools, Infrastructure & Databases", icon: Postgresql, match: ["PostgreSQL", "Postgres"] },
   { id: "prisma", name: "Prisma", group: "Tools, Infrastructure & Databases", icon: Prisma },
   { id: "sqlite", name: "SQLite", group: "Tools, Infrastructure & Databases" },
+  // Microsoft Platform & AI
+  { id: "azure", name: "Microsoft Azure", group: "Microsoft Platform & AI", match: ["Microsoft Azure", "Azure"] },
+  { id: "copilot-studio", name: "Microsoft Copilot Studio", group: "Microsoft Platform & AI", match: ["Copilot Studio"] },
+  { id: "power-apps", name: "Microsoft Power Apps", group: "Microsoft Platform & AI", match: ["Power Apps"] },
+  { id: "dlp", name: "DLP", group: "Microsoft Platform & AI" },
+  { id: "environment-management", name: "Environment Management", group: "Microsoft Platform & AI" },
+  { id: "data-security", name: "Data Security", group: "Microsoft Platform & AI" },
+  { id: "ai-enablement", name: "AI Enablement", group: "Microsoft Platform & AI" },
 ];
 
 const GROUP_ORDER: ReadonlyArray<SkillGroupLabel> = [
   "Languages",
   "Frameworks & Engines",
   "Tools, Infrastructure & Databases",
+  "Microsoft Platform & AI",
 ];
 
 // --------------------------------------------------------------- proof

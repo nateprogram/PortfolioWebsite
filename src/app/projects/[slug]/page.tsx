@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { BackLink } from "@/components/back-link";
@@ -37,13 +38,33 @@ export async function generateMetadata({
   params,
 }: {
   params: Promise<{ slug: string }>;
-}) {
+}): Promise<Metadata> {
   const { slug } = await params;
   const project = DATA.projects.find((p) => p.slug === slug);
   if (!project) return {};
+  const { title, summary: description, href: url } = project;
   return {
-    title: project.title,
-    description: project.summary,
+    title,
+    description,
+    // openGraph and twitter replace the layout's objects instead of
+    // merging with them, so the site-wide fields are repeated here. Next
+    // fills in twitter's title, description and image from openGraph.
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: DATA.name,
+      locale: "en_US",
+      type: "website",
+      images: {
+        url: `${url}/og.jpg`, // og.jpg/route.ts
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: project.image ? `${title} screenshot` : title,
+      },
+    },
+    twitter: { card: "summary_large_image" },
   };
 }
 

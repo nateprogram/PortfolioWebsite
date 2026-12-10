@@ -32,6 +32,8 @@ Dev server runs at http://localhost:3000.
 | `src/lib/resume-pdf.tsx`               | The PDF document itself                               |
 | `scripts/check-content.ts`             | `npm run check:content`, the data consistency check   |
 | `src/app/projects/[slug]/page.tsx`     | Per-project detail page                               |
+| `src/app/projects/[slug]/og.jpg/route.ts` | Each project's link preview picture, drawn at build |
+| `src/lib/project-og.tsx`               | The drawing of that picture                           |
 | `src/lib/particles.ts`                 | TS port of the Mayhem Engine emitter (hero + playground) |
 | `src/components/section/`              | Home-page sections (experience, projects, contact)    |
 | `src/app/globals.css`                  | Theme (TRON: Legacy, with sources), the four category lights, the Grid floor, print styles |

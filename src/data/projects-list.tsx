@@ -16,6 +16,9 @@
 //                 generated cover. Paths are under /public.
 //   shots         phone screenshots, fanned out on the card (mobile apps)
 //   poster        still frame for `video` (shown until it scrolls into view)
+//   previewCrop   the part of poster / image to show in link previews, in
+//                 the picture's own pixels; without it, the full width
+//                 from the top (see src/lib/project-og.tsx)
 //   hideFromGrid  keep the /projects/<slug> page but leave it off the grid
 //                 (the internships live on the Experience timeline instead)
 
@@ -39,6 +42,7 @@ type ProjectEntry = {
   video?: string;
   poster?: string;
   shots?: ReadonlyArray<string>;
+  previewCrop?: { left: number; top: number; width: number; height: number };
   hideFromGrid?: boolean;
 };
 
@@ -108,6 +112,8 @@ const ENTRIES: ReadonlyArray<ProjectEntry> = [
     ],
     links: [],
     image: "/projects/stockai/hero.png",
+    // The predictions and the accuracy chart, without the empty margins.
+    previewCrop: { left: 661, top: 78, width: 2432, height: 1277 },
   },
   {
     title: "Mayhem Engine · Zeppelin Rush",

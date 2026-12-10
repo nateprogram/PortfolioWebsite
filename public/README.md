@@ -9,8 +9,11 @@ the site never shows a broken image icon.
 | File                    | Size                  | Shows up at              |
 | ----------------------- | --------------------- | ------------------------ |
 | `/avatar.png` or `.jpg` | square, ≥ 400 × 400   | hero avatar (top of home) |
-| `/og-image.png`         | 1200 × 630            | social share preview      |
 | `/favicon.ico`          | 32 × 32 / 64 × 64     | browser tab               |
+
+Link previews need no file here. The site draws them: the home page's in
+`src/app/opengraph-image.tsx`, and each project's from its own media
+below (`src/lib/project-og.tsx`).
 
 ## Education
 

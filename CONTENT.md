@@ -28,6 +28,7 @@ broken edit can't deploy.
 | Which projects are on the resume, and their bullets     | `src/data/resume.ts` → `PROJECT_PICKS` |
 | A project card on the homepage                          | `src/data/projects-list.tsx`           |
 | A project's full write-up page (`/projects/<slug>`)     | `src/data/projects/<slug>.tsx`         |
+| What a shared link to a project shows                   | its card in `src/data/projects-list.tsx` |
 | Images and videos                                       | `public/` (see `public/README.md`)     |
 | Which color each category is                            | `src/data/project-filters.ts` (`light`), explained in `src/data/lights.ts` |
 
@@ -101,6 +102,15 @@ list is its position on the homepage.
 Media is optional. Without an image the card draws a generated cover.
 `shots` (2-3 phone screenshots) and `video` (+ a `poster` still) are
 also supported; see the comment at the top of the file.
+
+The card is also the link preview on LinkedIn, Slack, X and the rest:
+the title, the summary, and a 1200 x 630 picture that each build draws at
+`/projects/<slug>/og.jpg`. The picture is the card's screenshot, or the
+title and summary on the Grid if there isn't one. If a screenshot is
+mostly margin at that size, set `previewCrop` to the part worth showing.
+LinkedIn keeps its own copy of a preview; to refresh one after a deploy,
+put the link through its
+[Post Inspector](https://www.linkedin.com/post-inspector/).
 
 **Color comes from the first category.** The site uses TRON: Legacy's
 circuit colors, where color says whose side a program is on:

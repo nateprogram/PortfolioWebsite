@@ -152,7 +152,7 @@ export const RESUME: Resume = {
     PROFILE.contact.social.GitHub.url,
     PROFILE.url,
   ].map((href) => ({ label: linkLabel(href), href })),
-  updated: "Oct 2026",
+  updated: "Dec 2026",
   summary:
     "AI Engineer at Cyclotron, Inc. C++, C#, Python, and TypeScript engineer. Shipped a scheduling app to web, iOS, and Android under my LLC. Built a live ML trading research platform and a C++ game engine that shipped a game to Steam. I use Claude Code to ship MVPs fast. Shipped games with teams of 6 and 19 at DigiPen.",
   // The same list as the homepage chips (skills.ts), grouped.

@@ -127,7 +127,7 @@ export const EXTENDED_EXPERIENCE: ExtendedExperience = {
     "High school: Archbishop Murphy High School, graduated 2021.",
     "Public email is NateWhite.dev@gmail.com. Personal email on past submitted resumes is Nwhit12@gmail.com. Use NateWhite.dev@gmail.com unless told otherwise.",
     "Phone: 425-518-1209.",
-    "Linkedin: linkedin.com/in/nathan-white-799765218",
+    "Linkedin: linkedin.com/in/nate-white-799765218",
     "GitHub: github.com/nateprogram",
     "Lives in Chicago, IL (previously the Seattle area).",
     "LinkedIn lists '.NET MAUI' as a Top Skill. Nate has not shipped anything in .NET MAUI. Do NOT include .NET MAUI in generated resumes or skill lists. (LinkedIn UI is currently not letting him remove it; Nate is working on that separately.)",

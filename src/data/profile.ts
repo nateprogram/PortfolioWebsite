@@ -53,7 +53,7 @@ export const PROFILE = {
       },
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/nathan-white-799765218/",
+        url: "https://www.linkedin.com/in/nate-white-799765218/",
         icon: Icons.linkedin,
         navbar: true,
       },

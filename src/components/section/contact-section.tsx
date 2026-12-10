@@ -42,7 +42,7 @@ export default function ContactSection() {
           >
             {DATA.contact.email}
           </Link>{" "}
-          if you'd like to talk, or want a walkthrough of any project.
+          if you&apos;d like to talk, or want a walkthrough of any project.
         </p>
       </div>
     </div>
